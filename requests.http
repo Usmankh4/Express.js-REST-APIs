@@ -1,0 +1,28 @@
+### Get all tickets
+GET http://localhost:3000/api/tickets
+
+### Get one ticket by id
+GET http://localhost:3000/api/tickets/1
+
+### POST a new ticket (happy path)
+POST http://localhost:3000/api/tickets
+Content-Type: application/json
+
+{
+  "title": "Server is down",
+  "status": "open"
+}
+
+### POST with empty body — should return 400
+POST http://localhost:3000/api/tickets
+Content-Type: application/json
+
+### POST a new ticket cats
+
+POST http://localhost:3000/api/tickets
+Content-Type: application/json
+
+{
+  "title": "I like cats",
+  "status": "open"
+}
